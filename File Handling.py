@@ -1,0 +1,10 @@
+file = open("pyfile.txt","w")
+file.write("This file was created on PyCharm.")
+file.writelines([" ","r is for read, ", "w is for write, ", "a is for append, ", "and r+ is for read & write"])
+file.close()
+
+file = open("pyfile.txt","r+")
+file.write("This file has been read and written in.")
+data = file.readlines()
+print(data)
+file.close()

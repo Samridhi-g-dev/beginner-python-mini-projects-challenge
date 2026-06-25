@@ -1,0 +1,1 @@
+This file was created on PyCharm. r is for read, w is for write, a is for append, and r+ is for read & writeThis file has been read and written in.
