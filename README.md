@@ -1,7 +1,7 @@
 # 🐍 15-days of Python for Beginners
 ### A multi-day sprint mastering foundational Python logic, data structures, and mini-challenges.
 
-- Recommending Visual Studio for a practice platform or Pycharm.
+- Recommending Visual Studio or Pycharm for a practice platform.
 
 *Projects*
 1. Armstrong Number
